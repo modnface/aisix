@@ -17,7 +17,7 @@ reqwest = { version = "0.13", default-features = false, features = [
   "stream",
   "native-tls",
 ] }
-openssl = { version = "0.10.77" }
+openssl = { version = "0.10.80" }
 tokio-openssl = "0.6"
 clap = { version = "4.6.0", features = ["derive"] }
 config = "0.15"
